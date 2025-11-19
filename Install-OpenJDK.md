@@ -32,12 +32,12 @@ sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/JavaVir
 ```
 (Use `/opt/homebrew` instead of `/usr/local` if you're on Apple Silicon.)
 
-### 4. Check installed Java versions on Mac
+## Check installed Java versions on Mac
 ```
 /usr/libexec/java_home -V
 ```
 
-### Export path
+## Export path
 If you need to have this software first in your PATH instead consider running:
 ```
 echo 'export PATH="/usr/local/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc
