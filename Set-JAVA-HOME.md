@@ -23,3 +23,9 @@ export JAVA_HOME="$(brew --prefix openjdk)/libexec/openjdk.jdk/Contents/Home"
 ```
 source ~/.zshrc
 ```
+
+## Test
+maven requires JAVA_HOME to run
+```
+mvn test
+```
