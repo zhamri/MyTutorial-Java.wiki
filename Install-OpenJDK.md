@@ -30,6 +30,13 @@ macOS does not automatically link newer JDKs, so you must link it manually:
 ```
 brew link --force --overwrite openjdk@21
 ```
+Output:
+```
+Linking /usr/local/Cellar/openjdk@21/21.0.9... 65 symlinks created.
+
+If you need to have this software first in your PATH instead consider running:
+  echo 'export PATH="/usr/local/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc
+```
 If Homebrew refuses to link, use this alternative:
 ```
 sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk \
