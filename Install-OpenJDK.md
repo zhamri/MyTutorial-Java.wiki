@@ -70,6 +70,11 @@ OpenJDK Runtime Environment Homebrew (build 21.0.9)
 OpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)
 ```
 
+## Check JAVA_HOME
+```
+echo $JAVA_HOME
+```
+
 
 
 
