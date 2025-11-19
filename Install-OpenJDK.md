@@ -66,7 +66,9 @@ java -version
 ```
 Expected output:
 ```
-openjdk version "21" 2023-09-19
+openjdk version "21.0.9" 2025-10-21
+OpenJDK Runtime Environment Homebrew (build 21.0.9)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)
 ```
 
 
