@@ -25,24 +25,23 @@ For compilers to find openjdk@21 you may need to set:
 (base) ~ % 
 ```
 
-## Link OpenJDK 21 to your system
+### 3. Link OpenJDK 21 to your system
 macOS does not automatically link newer JDKs, so you must link it manually:
 ```
-brew link --force --overwrite openjdk@21
-```
-Output:
-```
-Linking /usr/local/Cellar/openjdk@21/21.0.9... 65 symlinks created.
-
-If you need to have this software first in your PATH instead consider running:
-  echo 'export PATH="/usr/local/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc
-```
-If Homebrew refuses to link, use this alternative:
-```
-sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk \
-/Library/Java/JavaVirtualMachines/openjdk-21.jdk
+sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-21.jdk
 ```
 (Use `/opt/homebrew` instead of `/usr/local` if you're on Apple Silicon.)
+
+### 4. Check installed Java versions on Mac
+```
+/usr/libexec/java_home -V
+```
+
+### Export path
+If you need to have this software first in your PATH instead consider running:
+```
+echo 'export PATH="/usr/local/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc
+```
 
 
 ## Set JAVA_HOME
