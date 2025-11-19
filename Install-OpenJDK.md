@@ -74,6 +74,10 @@ OpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)
 ```
 echo $JAVA_HOME
 ```
+Output:
+```
+/usr/local/Cellar/openjdk@21/21.0.9/libexec/openjdk.jdk/Contents/Home
+```
 
 
 
