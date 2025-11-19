@@ -45,5 +45,10 @@ source ~/.zshrc
 ```
 OpenJDK 23 should no longer appear.
 
+## Check JAVA_HOME
+```aiignore
+echo $JAVA_HOME
+```
+
 
 
