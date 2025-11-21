@@ -38,6 +38,12 @@ sudo ln -sfn /opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/Java
 ```
 /usr/libexec/java_home -V
 ```
+Output (Apple Silicon)
+```
+Matching Java Virtual Machines (1):
+    21.0.9 (arm64) "Homebrew" - "OpenJDK 21.0.9" /opt/homebrew/Cellar/openjdk@21/21.0.9/libexec/openjdk.jdk/Contents/Home
+/opt/homebrew/Cellar/openjdk@21/21.0.9/libexec/openjdk.jdk/Contents/Home
+```
 
 ## Export path
 If you need to have this software first in your PATH instead consider running:
