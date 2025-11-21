@@ -29,6 +29,8 @@ For compilers to find openjdk@21 you may need to set:
 macOS does not automatically link newer JDKs, so you must link it manually:
 ```
 sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-21.jdk
+OR
+sudo ln -sfn /opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-21.jdk
 ```
 (Use `/opt/homebrew` instead of `/usr/local` if you're on Apple Silicon.)
 
@@ -41,6 +43,8 @@ sudo ln -sfn /usr/local/opt/openjdk@21/libexec/openjdk.jdk /Library/Java/JavaVir
 If you need to have this software first in your PATH instead consider running:
 ```
 echo 'export PATH="/usr/local/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc
+OR
+echo 'export PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH"' >> ~/.zshrc (Apple Silicon)
 ```
 
 
