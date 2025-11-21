@@ -63,6 +63,14 @@ echo 'export JAVA_HOME="$(/usr/libexec/java_home -v 21)"' >> ~/.bash_profile
 source ~/.bash_profile
 ```
 
+#### Best method (Apple Silicon)
+Add this to ~/.zprofile:
+```
+export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
+export PATH="$JAVA_HOME/bin:$PATH"
+```
+
+
 ## Verify
 ```
 java -version
